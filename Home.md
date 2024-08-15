@@ -20,13 +20,13 @@ In the table [here](https://docs.google.com/spreadsheets/d/1ScXr8c2iAHr8SpHlkQw0
 
 ### 0. MinBias GEN-SIM
 
-Before all of this we should generate the MinBias for the target release for Run3 and Phase2 (the current one is D98) geometries. These will be used as inputs for the PU samples and we need GEN-SIM only. In order to do this the best way would be to take the wf number you have for RelVals and create a new ticket with the relative MinBias wf
+Before all of this we should generate the MinBias for the target release for Run3 and Phase2 (the current one is D98) geometries. These will be used as inputs for the PU samples and we need GEN-SIM only. In order to do this the best way would be to take the wf number you have for RelVals and create a new ticket with the relative MinBias wf. Here few examples.
 
 |             | **2023** | **2024** | **Phase2 D98** | **Phase2 D110** |
 |-------------|---------:|---------:|----------------|-----------------|
 | **MinBias** | 12440    | 12840    | 24840          |           29640 |
 	
-create the RelVals and then delete the steps after the GEN-SIM step. 
+create the RelVals and then delete the steps (check here to learn how to act on RelVal tickets) after the GEN-SIM step. 
 
 In parallel to these samples (that will be very fast, less than a day) you can go to the Data and noPU step.
  
