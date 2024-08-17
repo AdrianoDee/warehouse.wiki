@@ -20,7 +20,7 @@ To create a ticket you can use two ways (circled in red above):
 
 Either way you will see a form like the one right here. All the entries are listed and explained in the table below. Let's see in detail few of them.
 
-*Note: Once the ticket RelVals have been created, if a RelVal needs to be created, one will need to create new ticket from scratch. *
+*Note: Once the ticket RelVals have been created, if a RelVal needs to be created, one will need to create new ticket from scratch.*
 
 ### Workflow IDs to cmsDriver arguments
 
