@@ -40,16 +40,18 @@ Example: ticket's release is CMSSW_12_0_0, workflow's name is TTbar_14TeV, step 
 
 ### Rewrite GT string
 
-If Rewrite GT string field is not empty, it will be used to overwrite the middle part of input dataset (if it exists) and middle part of pileup_input of each step (if it exists). There is a small logic difference when changing input dataset and pileup dataset:
+The Rewrite GT string field has a double use.
+
+is not empty, it will be used to overwrite the middle part of input dataset (if it exists) and middle part of pileup_input of each step (if it exists). There is a small logic difference when changing input dataset and pileup dataset:
 For input dataset, the middle part is replaced with as-is Rewrite GT value, e.g. if Rewrite GT string value is AABBCC, and input dataset is /PrimaryDS/EraGlobalTagPS/DATATIER then it will be changed to /PrimaryDS/AABBCC/DATATIER.
 For pileup dataset, PU_ is removed from Rewrite GT value first (if it was there) and only then middle part is replaced with this vale, e.g. if Rewrite GT string value is A-PU_BBBCCC and pileup_input is /PrimaryDS/EraGlobalTagPS/DATATIER then it will be changed to /PrimaryDS/A-BBBCCC/DATATIER and newest version of /PrimaryDS/A-BBBCCC-vX/DATATIER will be fetched and used, where X is the version.
 This feature is useful when globaltag specified in RelVal steps file is not up to date and would have to be changed for each created RelVal.
 
-### SCRAM arch
-When setting up CMSSW environment to run run_the_matrix_pdmv.py RelVal machine will use default SCRAM arch of the CMSSW release specified in the ticket. Default SCRAM arch for each release can be found here: https://cmssdt.cern.ch/SDT/cgi-bin/ReleasesXML?anytype=1. 
+### SCRAM ARCH
+When setting up CMSSW environment to run `run_the_matrix_pdmv.py` RelVal machine will use default SCRAM arch of the CMSSW release specified in the ticket. Default SCRAM arch for each release [can be found here](https://cmssdt.cern.ch/SDT/cgi-bin/ReleasesXML?anytype=1). 
 It is possible to override this default SCRAM arch lookup by specifying a SCRAM arch in the "SCRAM arch" field. If the field is empty, default value will be used. If field is not empty, specified value will be used when setting up the environment.
-Example: if ticket CMSSW release is set to CMSSW_12_0_0_pre4 and SCRAM arch field is empty, then slc7_amd64_gcc900 will be used. However, if there is a need to use different SCRAM arch, e.g. slc7_amd64_gcc10 then this can be achieved by putting slc7_amd64_gcc10 in ticket's SCRAM arch field.
-SCRAM arch value (either specified or empty field) will be propagated to all created RelVals.
+
+*Example: if ticket CMSSW release is set to CMSSW_14_1_0_pre4 and SCRAM arch field is empty, then `el8_amd64_gcc12` will be used. However, if there is a need to use different SCRAM arch, simply fill the field with it ,e.g. `el9_amd64_gcc12` and this value will be propagated to all created RelVals.*
 
 
 ### Summary Table
