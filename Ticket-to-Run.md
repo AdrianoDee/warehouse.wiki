@@ -31,7 +31,7 @@ create the RelVals and then delete the steps after the GEN-SIM step. In order to
 **N.B.: This procedure will be easier once we will have GEN-SIM only wfs.**
 
 
-## No PU Standard Samples
+### No PU Standard Samples
 
 The noPU samples for Phase2, HIN and Run3 (2024) may go in parallel with the MinBias ones (given they don't depend one on another). In a normal situation, in order to minimize the statistical fluctuations we can recycle the GEN-SIM from the Reference release (check the Recycle Input section). Then we will need two pairs of set of samples per each contition (so 2x3):
 
