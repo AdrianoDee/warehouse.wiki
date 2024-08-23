@@ -31,7 +31,7 @@ create the RelVals and then delete the steps after the GEN-SIM step. In order to
 **N.B.: This procedure will be easier once we will have GEN-SIM only wfs.**
 
 
-### No PU Standard Samples
+### No PU Samples
 
 The noPU samples for Phase2, HIN and Run3 (2024) may go in parallel with the MinBias ones (given they don't depend one on another). In a normal situation, in order to minimize the statistical fluctuations we can recycle the GEN-SIM from the Reference release (check the Recycle Input section). Then we will need two pairs of set of samples per each contition (so 2x3):
 
@@ -45,7 +45,7 @@ Note that, if in a specific release there have been changes to the SIM step that
 **N.B.: This procedure could be updated to use a common set of GEN rerunning the SIM step everytime.**
 
 
-### PU Standard Samples
+### PU Samples
 
 Once the MinBias GEN-SIM have been produced (should take no more than a couple of days) we can proceed to produce the PU samples for (again) Phase2, HIN and Run3. In order to use the freshly produced MinBias, one would need to write the corresponding MinBias GT String under the "Overwrite GT String" field in the ticket creation. The schema below shows a simplified representation of the validation process for standard noPU and PU samples.
 
