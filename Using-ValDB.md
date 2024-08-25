@@ -2,7 +2,7 @@
 
 Find here a set of campaign descriptions for the standard validations for Run3 (pp+HIN), Phase2 and Data. These are just examples you may adapt to your case. But do as you prefer, of course! Note that while `cmsTalk` renders markdown (that is used here), the valDB description field doesn't. So it's still useful to keep the link on the bottom as a bibliography. There are some notes all around wrapped in comments.
 
-## Run3 2024
+## Run3 Campaign
 
 ```
 ### Goal: 
@@ -71,3 +71,62 @@ You can reach us either commenting here, on valDB, on Mattermost [7] or writing 
 [7] https://mattermost.web.cern.ch/cms-ppd/channels/ppd-validations
 ```
  
+## Data Campaign
+
+```
+### Goal: 
+- This is a regular validation campaign for Run3 (2022 and 2023) data.
+- We have rerun the chain from the HLT step up to the DQM on top of the data RAW. 
+- The general goals in the comparison between the target and reference are listed in the link [1.1]. 
+- Relative priority for various campaigns and validation instructions are listed in the twiki [1.2] 
+
+### Notes and relval/relmon info: 
+- We have produced the relvals with the reduced workflow list according to the interested groups and details of workflows can be found in the Google sheet [2.1] 
+- This campaign contains a standard set of 
+    - 28 workflows for 2022. [2.2]
+    - 16 workflows for 2023. [2.3]
+- Check the links provided for more informations on the workflows and the samples. Look at the latest two columns for the output datasets and the wfs status. From there you can also access the Stat2 page for each workflow.
+
+### Conditions
+- 2023:
+ - HLT: 141X_dataRun3_HLT_frozen_v1
+ - Offline: 141X_dataRun3_Prompt_frozen_v1
+- 2022:
+ - HLT: 141X_dataRun3_HLT_frozen_v1
+ - Offline: 140X_dataRun3_v4
+
+### Relmon Comparisons:
+- Data 2022 [3.1]
+- Data 2023 [3.2] 
+
+### GT differences:
+GT changes w.r.t. CMSSW_14_1_0_pre4 documented in the cms-sw PR [4]
+
+### Release note:[5]
+### ValDB:[6]
+
+### Contacts
+You can reach us either commenting here, on valDB, on Mattermost [7] or writing to cms-ppd-pdmv-val-admin@cern.ch
+
+### Links :
+*Basic infos* 
+[1.1] https://twiki.cern.ch/twiki/bin/view/CMS/PdmVRelValValidatorInstruction#Introduction_general_goals_of_a 
+[1.2] https://twiki.cern.ch/twiki/bin/view/CMS/PdmVRelValValidatorInstruction 
+[2.1] https://docs.google.com/spreadsheets/d/1ScXr8c2iAHr8SpHlkQw0-EB5w6U-5bYtEwUDdjNwhG0/edit#gid=0 
+
+*Workflows*
+[2.2] https://cms-pdmv-prod.web.cern.ch/relval/relvals?ticket=CMSSW_14_1_0_pre5__Data_Run3_2022_Data-00001&shown=1082239&page=0&limit=50
+[2.3] https://cms-pdmv-prod.web.cern.ch/relval/relvals?ticket=CMSSW_14_1_0_pre5__Data_Run3_2023_Data-00001&shown=1082239&page=0&limit=50
+
+*RelMons*
+[3.1] https://cms-pdmv-prod.web.cern.ch/relmon/?q=14_1_0_pre6vs14_1_0_pre5_Data2022
+[3.2] https://cms-pdmv-prod.web.cern.ch/relmon/?q=14_1_0_pre6vs14_1_0_pre5_Data2023
+
+*Conditions*
+[4] https://github.com/cms-sw/cmssw/pull/45220
+
+*Miscs*
+[5] https://github.com/cms-sw/cmssw/releases/CMSSW_14_1_0_pre5
+[6] https://cms-pdmv-prod.web.cern.ch/valdb/campaigns/14_1_0_pre5_2024
+[7] https://mattermost.web.cern.ch/cms-ppd/channels/ppd-validations
+```
