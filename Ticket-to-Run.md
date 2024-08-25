@@ -12,7 +12,7 @@ In this section we will see what we produce and how. The rationale under the fol
 
 **N.B.: This is updated to Sep 2024.**
 
-Currently, for each pre-release, we produce samples for HIN, Phase2 and Run3 (2024) conditions. In all the cases we produce also samples with pile-up. So, then the very first step is to produce enough MinBias samples to simulate the PU. 
+Currently, for each pre-release, we produce samples for HIN, Phase2 and Run3 (2024) conditions. In all the cases we produce also samples with pile-up. So, then the very first step is to produce enough MinBias samples to simulate the PU.
 
 ### Min Bias GEN-SIM for PU
 
@@ -88,11 +88,11 @@ For B-physics we run a set of special wfs, identified by the `*.81` suffix, on t
 
 In this case we do something slighlty different. Each closed release (so e.g. `12_5_0`,`13_0_0`, or `14_1_0`) we produce the common GEN once for all the following cycle (so `12_6_0_preX`, `13_1_0_preX`, `14_2_X`). Then we the noPU and PU BPH workflows recycling the common GEN. 
 
-It's worth anyway, to check with GEN group if they think something imporant changed in the latest pre-release so that we need to re-run the wfs from the GEN step (and then use those as the baseline for the future). 
+It's worth anyway, to check with GEN group if they think something imporant changed in the latest pre-release so that we need to re-run the wfs from the GEN step (and then use those as the baseline for the future). Check also that there was no major change in the beam spot for the conditions we run (now the standard automatic ones 2024).
  
 **N.B.: For 14_1_X cycle we have produced these for the first time in 14_1_0_pre6 since before the GENOnly wfs were not defined. **
 
-The schema below shows a simplified representation of the BPH tickets.
+The schema below shows a simplified representation of the BPH tickets. **Thought for the future: this schema may be applied to all MC tickets.**
 
 <img width="1000" alt="image" align="center" src="https://github.com/user-attachments/files/16729516/relval_schema_bph.pdf">
 
@@ -102,7 +102,15 @@ The schema below shows a simplified representation of the BPH tickets.
 Together with the MC tickets we run a set of data RelVals in which we recycle the RAW for different PDs and Eras. We have a set of three tickets, one per each year (2022, 2023 and 2024). These usually takes some time and may be sent together with the MinBias wfs (since they don't depend on them). 
 
 
-## An useful checklist
+## Wfs Ids
+
+Find in the table [here](https://docs.google.com/spreadsheets/d/1ScXr8c2iAHr8SpHlkQw0-EB5w6U-5bYtEwUDdjNwhG0/pubhtml?gid=0&single=true&widget=true&headers=false) all the wfs numbers updated for the latest release (updated to `14_1_0_pre6`).
+
+## Tickets Summary Schema
+
+Find in the table [here](https://docs.google.com/spreadsheets/d/1ScXr8c2iAHr8SpHlkQw0-EB5w6U-5bYtEwUDdjNwhG0/pubhtml?gid=0&single=true&widget=true&headers=false) all the wfs numbers updated for the latest release. In addition find [here](https://cms-pdmv-prod.web.cern.ch/relval/tickets?cmssw_release=*CMSSW_1_2_3*&shown=171&page=0&limit=50&sort=memory&sort_asc=false) some "dummy" tickets in a non-existing `CMSSW_1_2_3_preX` or `CMSSW_1_2_3`. You can clone this **but CHECK THEM**.
+
+## An useful (growing) checklist
 
 - [ ] You may want to check CMS-RECO-PROFILING page for the measured memory usage for the release to validate. In the past we have experienced jumps between releases that caused many wfs to fails. If you have any doubts check with RECO conveners.
 - 
