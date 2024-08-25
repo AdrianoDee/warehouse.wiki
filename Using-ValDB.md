@@ -1,11 +1,8 @@
-
-
-<!--- test --->
-
-
 # Campaign Description Templates/Examples
 
-Find here a set of campaign descriptions for the standard validations for Run3 (pp+HIN), Phase2 and Data. These are just examples you may adapt to your case. But do as you prefer, of course! Note that while `cmsTalk` renders markdown (that is used here), the valDB description field doesn't. So it's still useful to keep the link on the bottom as a bibliography. There are some notes all around
+Find here a set of campaign descriptions for the standard validations for Run3 (pp+HIN), Phase2 and Data. These are just examples you may adapt to your case. But do as you prefer, of course! Note that while `cmsTalk` renders markdown (that is used here), the valDB description field doesn't. So it's still useful to keep the link on the bottom as a bibliography. There are some notes all around wrapped in comments.
+
+<!--- test --->
 
 ## Run3 2024
 
