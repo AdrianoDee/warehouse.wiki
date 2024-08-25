@@ -2,8 +2,6 @@
 
 Find here a set of campaign descriptions for the standard validations for Run3 (pp+HIN), Phase2 and Data. These are just examples you may adapt to your case. But do as you prefer, of course! Note that while `cmsTalk` renders markdown (that is used here), the valDB description field doesn't. So it's still useful to keep the link on the bottom as a bibliography. There are some notes all around wrapped in comments.
 
-<!--- test --->
-
 ## Run3 2024
 
 ```
@@ -38,7 +36,7 @@ Find here a set of campaign descriptions for the standard validations for Run3 (
 
 GT changes w.r.t. CMSSW_14_1_0_pre4 documented in the cms-sw PR [4]
 
-(*Note: usually there will be a PR describing the GT updates. If not you can use confDB to check for variations and post the link here*)
+<!--- (*Note: usually there will be a PR describing the GT updates. If not you can use confDB to check for variations and post the link here*) --->
 
 ### Release note:[5]
 ### ValDB:[6]
@@ -56,7 +54,7 @@ You can reach us either commenting here, on valDB, on Mattermost [7] or writing 
 [2.2] https://cms-pdmv-prod.web.cern.ch/relval/relvals?ticket=CMSSW_14_1_0_pre5__Data_Run3_2022_Data-00001&shown=1082239&page=0&limit=50
 [2.3] https://cms-pdmv-prod.web.cern.ch/relval/relvals?ticket=CMSSW_14_1_0_pre5__Data_Run3_2023_Data-00001&shown=1082239&page=0&limit=50
 
-(*Note: the `shown=1082239` settings allows to show the Workflows status and Output Datasets*)
+<!--- (*Note: the `shown=1082239` settings allows to show the Workflows status and Output Datasets*) --->
 
 *RelMons*
 [3.1] https://cms-pdmv-prod.web.cern.ch/relmon/?q=14_1_0_pre5vs14_1_0_pre4_2024 (the first hit)
